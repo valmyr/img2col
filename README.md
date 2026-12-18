@@ -3,6 +3,12 @@
 ## Visão Geral
 
 O módulo `img2row` implementa a operação **Im2Col** (*image to column*) em hardware, transformando uma janela de imagem 2D em uma matriz de colunas usada tipicamente como pré-processamento para convolução via multiplicação de matrizes (GEMM). É parametrizável em largura de dados, tamanho do kernel, tamanho da janela de entrada e stride. A versão 2.0 introduz **paralelismo espacial de janelas**: múltiplos patches de linhas distintas são extraídos e gravados simultaneamente a cada ciclo de clock.
+## Diagram
+
+<p align="center">
+<img title="Diagram" alt="Alt text" src="images/valmyr-img2col-diagram.png" width="100%" height="100%">
+</p>
+
 
 ## Parâmetros
 
