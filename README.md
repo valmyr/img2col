@@ -6,7 +6,7 @@ O módulo `img2row` implementa a operação **Im2Col** (*image to column*) em ha
 ## Diagram
 
 <p align="center">
-<img title="Diagram" alt="Alt text" src="images/valmyr-img2col-diagram.png" width="100%" height="100%">
+<img title="Diagram" alt="Alt text" src="images/valmyr-img2col-diagram.png" width="50%" height="25%">
 </p>
 
 
